@@ -12,7 +12,7 @@ class ContextStore:
 
         if existing:
 
-            if version <= existing["version"]:
+            if version < existing["version"]:
                 return False
 
         self.store[key] = {
